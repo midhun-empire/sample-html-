@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yay!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container slide-in">
+        <h1>Yayy I knew it! </h1>
+        <h1>you love me </h1>
+        <h1>I love you to sottumani ❤️</h1>
+        <video src="img/WhatsApp Video 2026-04-30 at 6.27.15 PM.mp4" autoplay loop muted playsinline class="cute-gif" style="object-fit: cover;"></video>
+    </div>
+
+    <div class="floating-hearts"></div>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            var duration = 4 * 1000;
+            var end = Date.now() + duration;
+
+            (function frame() {
+                confetti({
+                    particleCount: 5,
+                    angle: 60,
+                    spread: 55,
+                    origin: { x: 0 },
+                    colors: ['#ffb6c1', '#ffc0cb', '#ff69b4', '#ffffff', '#ff0000']
+                });
+                confetti({
+                    particleCount: 5,
+                    angle: 120,
+                    spread: 55,
+                    origin: { x: 1 },
+                    colors: ['#ffb6c1', '#ffc0cb', '#ff69b4', '#ffffff', '#ff0000']
+                });
+
+                if (Date.now() < end) {
+                    requestAnimationFrame(frame);
+                }
+            }());
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Surprise For You!</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .gift-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: transparent;
+            border: none;
+            box-shadow: none;
+        }
+        .gift-box {
+            cursor: pointer;
+            transition: transform 0.3s, filter 0.3s;
+            max-width: 250px;
+            animation: pulse 2s infinite;
+            margin-top: 20px;
+        }
+        .gift-box:hover {
+            transform: scale(1.1);
+            filter: drop-shadow(0 0 30px rgba(255, 0, 0, 0.8));
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container slide-in gift-container">
+        <h1>Click to open your surprise! ✨</h1>
+        <div class="gift-box" onclick="window.location.href='index.html';" style="font-size: 150px; position: relative; z-index: 9999; user-select: none;">🎁</div>
+    </div>
+    
+    <div class="floating-hearts"></div>
+    <script src="script.js"></script>
+</body>
+</html>
